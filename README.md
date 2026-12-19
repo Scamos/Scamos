@@ -7,7 +7,6 @@
 - 📫 How to reach me:
         Instagram: @lo_scamo;
         LinkedIn: Scamozzi Samuele Dario
-- ⚡ Fun fact: after my bachelor degree I stayed at Politecnico di Milano to obtain my master degree too, and now I've got both.
 
 
 <!---
